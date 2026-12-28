@@ -1,0 +1,57 @@
+# AI Coding & Tools Routing Rules (Domain format for Mihomo / FlClash — faster lookup)
+# Repo: https://github.com/vaughny99/ai-coding-proxy-rules
+# Guide: https://aicodingkit.org/guides/cursor-claude-chatgpt-403-routing-guide/
+
+payload:
+  # Cursor
+  - '+.cursor.sh'
+  - '+.cursor.com'
+  - '+.cursorapi.com'
+  - '+.cursor-cdn.com'
+
+  # Anthropic / Claude
+  - '+.anthropic.com'
+  - '+.claude.ai'
+  - '+.claude.com'
+  - '+.claudeusercontent.com'
+  - '+.clau.de'
+
+  # OpenAI / ChatGPT
+  - '+.openai.com'
+  - '+.chatgpt.com'
+  - '+.oaistatic.com'
+  - '+.oaiusercontent.com'
+  - '+.sora.com'
+
+  # Google Gemini / AI Studio
+  - 'generativelanguage.googleapis.com'
+  - 'proactivebackend-pa.googleapis.com'
+  - '+.aistudio.google.com'
+  - '+.gemini.google.com'
+  - '+.makersuite.google.com'
+  - '+.notebooklm.google.com'
+  - '+.notebooklm.google'
+  - '+.deepmind.com'
+  - '+.deepmind.google'
+  - '+.labs.google'
+
+  # GitHub Copilot
+  - '+.githubcopilot.com'
+  - 'copilot-proxy.githubusercontent.com'
+  - 'api.individual.githubcopilot.com'
+  - 'api.business.githubcopilot.com'
+  - 'api.enterprise.githubcopilot.com'
+
+  # Other AI Coding & APIs
+  - '+.windsurf.com'
+  - '+.codeium.com'
+  - '+.perplexity.ai'
+  - '+.x.ai'
+  - '+.grok.com'
+  - '+.groq.com'
+  - '+.openrouter.ai'
+  - '+.huggingface.co'
+  - '+.hf.co'
+  - '+.poe.com'
+  - '+.replicate.com'
+  - '+.v0.dev'

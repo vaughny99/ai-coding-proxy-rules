@@ -1,0 +1,17 @@
+# FlClash / Clash Verge Rev / Mihomo 覆写片段示例
+# 作用：将 AI 编程工具域名定向分流到美西/非受限地区策略组（例如 AI-US），
+# 其余日常海外开发流量保持香港低延迟出口。
+# 使用时请将下方 "AI-US" 替换为你自己订阅中的美国/日本/新加坡节点组名称。
+
+rule-providers:
+  ai-coding:
+    type: http
+    behavior: domain
+    format: yaml
+    url: "https://raw.githubusercontent.com/vaughny99/ai-coding-proxy-rules/main/rules/ai-coding-domain.yaml"
+    path: ./ruleset/ai-coding-domain.yaml
+    interval: 86400
+
+rules:
+  # 请确保此行插入到通用代理规则（MATCH）之前
+  - RULE-SET,ai-coding,AI-US
